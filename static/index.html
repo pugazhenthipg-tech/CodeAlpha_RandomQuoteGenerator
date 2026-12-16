@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Fetch a random motivating quote from a SQLite-backed collection."
+    />
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">Q</span>
+          <div>
+            <h1>Random Quote Generator</h1>
+            <p>A little motivation, one quote at a time.</p>
+          </div>
+        </div>
+        <span class="stack-badge">FastAPI · SQLite</span>
+      </header>
+
+      <main id="main-content" tabindex="-1">
+        <section class="quote-card" aria-labelledby="quote-heading">
+          <p id="quote-heading" class="eyebrow">Daily inspiration</p>
+          <div class="quote-mark" aria-hidden="true">“</div>
+
+          <blockquote class="quote-body">
+            <p id="quote-text" class="quote-text">Loading an inspiring quote…</p>
+            <footer id="quote-author" class="quote-author"></footer>
+          </blockquote>
+
+          <div class="quote-actions">
+            <button type="button" class="btn btn-primary" id="new-quote-btn">
+              New quote
+            </button>
+          </div>
+
+          <p id="quote-count" class="quote-count"></p>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>CodeAlpha Internship Project</span>
+        <span>FastAPI · REST · SQLite</span>
+      </footer>
+    </div>
+
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+    <noscript>
+      <p class="noscript-message">
+        This app needs JavaScript enabled to fetch quotes from the server.
+      </p>
+    </noscript>
+
+    <script type="module" src="/static/js/app.js"></script>
+  </body>
+</html>
